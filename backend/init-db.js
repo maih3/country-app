@@ -16,7 +16,7 @@ db.serialize(() => {
   db.run(`
     CREATE TABLE IF NOT EXISTS countries (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
-      name TEXT UNIQUE NOT NULL,
+      name TEXT UNIQUE NOT NULL
     )
   `, (err) => {
     if (err) {
