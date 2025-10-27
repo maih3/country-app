@@ -1,0 +1,86 @@
+.CountryList {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.CountryList-header {
+  padding: 1rem 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.CountryList-count {
+  color: white;
+  font-weight: 600;
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.CountryList-items {
+  list-style: none;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.CountryList-items::-webkit-scrollbar {
+  width: 8px;
+}
+
+.CountryList-items::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.CountryList-items::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.CountryList-items::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.CountryList-item {
+  padding: 1rem 1.5rem;
+  color: white;
+  font-size: 1.1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.2s ease;
+}
+
+.CountryList-item:last-child {
+  border-bottom: none;
+}
+
+.CountryList-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.highlight {
+  background: rgba(255, 255, 0, 0.3);
+  font-weight: bold;
+  padding: 0 2px;
+}
+
+@media (max-width: 768px) {
+  .CountryList-header {
+    padding: 0.8rem 1rem;
+  }
+
+  .CountryList-count {
+    font-size: 0.85rem;
+  }
+
+  .CountryList-item {
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .CountryList-items {
+    max-height: 50vh;
+  }
+}
+
